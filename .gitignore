@@ -20,6 +20,11 @@
 # production
 /build
 
+# local video storage
+/videos/
+/uploads/
+/data/
+
 # misc
 .DS_Store
 *.pem
